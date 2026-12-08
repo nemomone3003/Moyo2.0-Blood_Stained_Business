@@ -204,13 +204,13 @@
 									<layerOffset>-0.274</layerOffset>
 								</north>
 								<south>
-									<layerOffset>-0.278</layerOffset>
+									<layerOffset>-0.268</layerOffset>
 								</south>
 								<east>
-									<layerOffset>-0.278</layerOffset>
+									<layerOffset>-0.268</layerOffset>
 								</east>
 								<west>
-									<layerOffset>-0.278</layerOffset>
+									<layerOffset>-0.268</layerOffset>
 								</west>
 							</offsets>
 						</li>
@@ -571,7 +571,7 @@
 							</conditions>
 							<offsets>
 								<south>
-									<layerOffset>-0.274</layerOffset>
+									<layerOffset>-0.279</layerOffset>
 								</south>
 								<east>
 									<layerOffset>-0.2781</layerOffset>
